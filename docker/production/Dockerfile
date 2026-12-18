@@ -6,8 +6,8 @@
 #   1. BUNDLE castopod
 #   2. BUILD the FrankenPHP/debian based prod image
 #---------------------------------------------------
-    
-ARG PHP_VERSION="8.4.28"
+
+ARG PHP_VERSION="8.4.29"
 
 ####################################################
 # BUNDLE STAGE
@@ -15,7 +15,7 @@ ARG PHP_VERSION="8.4.28"
 # Bundle castopod for production using
 # a PHP / Alpine image
 #---------------------------------------------------
-FROM php:${PHP_VERSION}-alpine3.23 AS bundle
+FROM php:${PHP_VERSION}-alpine3.25 AS bundle
 
 LABEL maintainer="Yassine Doghri <yassine@doghri.fr>"
 
