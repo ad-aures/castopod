@@ -1,3 +1,10 @@
+## [1.15.8](https://code.castopod.org/adaures/castopod/compare/v1.15.7...v1.15.8) (2026-12-18)
+
+### Bug Fixes
+
+- **docker:** bump production image to PHP 8.4.29 (Dec 2026 security fixes)
+  ([a892d2e](https://code.castopod.org/adaures/castopod/commit/a892d2e021f506271ff7a654dc011d77a341c2b6))
+
 ## [1.15.7](https://code.castopod.org/adaures/castopod/compare/v1.15.6...v1.15.7) (2026-11-19)
 
 ### Bug Fixes
